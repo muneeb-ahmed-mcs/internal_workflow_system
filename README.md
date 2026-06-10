@@ -5,6 +5,11 @@
 A production-style **Django-based document approval workflow system** designed to simulate ERP-grade approval processes with sequential routing, role-based access control. The system demonstrates scalable workflow architecture similar to ERP platforms like Frappe/ERPNext.
 
 ---
+## 🚀 Live Demo
+
+👉 **[Visit Web Portal](https://imperial-produce-duty.ngrok-free.dev)**
+
+---
 
 ## Key Capabilities
 
@@ -74,18 +79,6 @@ Test credentials are provided in:
 
 ```
 user_credentials.txt
-```
-
-Use these credentials for Employee and Approver roles during testing.
-
----
-
-## Live Website to access
-
-YOu can visit website to check all the features:
-
-```
-[Visit Web Portal](https://imperial-produce-duty.ngrok-free.dev)
 ```
 
 Use these credentials for Employee and Approver roles during testing.
